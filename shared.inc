@@ -1,0 +1,45 @@
+SCREEN_W       equ 320
+SCREEN_H       equ 200
+TILE_SIZE      equ 16
+LEVEL_W        equ 60
+LEVEL_H        equ 12
+LEVEL_PIXELS   equ 960
+MAX_CAMERA     equ 640
+
+T_SKY          equ 0
+T_GROUND       equ 1
+T_BRICK        equ 2
+T_COIN_BLOCK   equ 3
+T_MUSH_BLOCK   equ 4
+T_EMPTY        equ 5
+T_PIPE_TL      equ 6
+T_PIPE_TR      equ 7
+T_PIPE_BL      equ 8
+T_PIPE_BR      equ 9
+T_STAIR        equ 10
+T_COIN         equ 11
+T_FLAG         equ 12
+
+S_TITLE        equ 0
+S_PLAYING      equ 1
+S_PAUSED       equ 2
+S_DYING        equ 3
+S_LIFE_LOST    equ 4
+S_WIN          equ 5
+S_COMPLETE     equ 6
+S_GAME_OVER    equ 7
+S_EXIT         equ 8
+
+WALK_ACC       equ 0020h
+FRICTION       equ 0010h
+WALK_MAX       equ 0180h
+RUN_MAX        equ 0280h
+GRAVITY        equ 0040h
+JUMP_SPEED     equ 0FA80h
+JUMP_CUT       equ 0FE00h
+FALL_MAX       equ 0400h
+STOMP_SPEED    equ 0FD00h
+GOOMBA_SPEED   equ 0080h
+KOOPA_SPEED    equ 00C0h
+SHELL_SPEED    equ 0300h
+MUSH_SPEED     equ 0100h

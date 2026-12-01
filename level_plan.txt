@@ -1,0 +1,55 @@
+SUPER MARIO ENGINE - LEVEL PLAN
+
+Level: World 1-1
+Map: 60 columns x 12 rows
+Tile size: 16 x 16 pixels
+Screen: 320 x 200 pixels
+
+Row 0:
+Reserved for score, coins, lives, time and health.
+
+Rows 1 to 9:
+Sky, coins, question blocks, bricks,
+pipes, enemies and platforms.
+
+Rows 10 and 11:
+Ground except where pits are placed.
+
+SCREEN 1 - Columns 0 to 19
+Mario starts at world x = 32.
+Add a mushroom question block early.
+Add a brick group, free coins and a Goomba.
+Include the first pit.
+
+SCREEN 2 - Columns 20 to 39
+Add a two-tile-high pipe and a Koopa.
+Add coin and mushroom question blocks.
+Include the second pit and more coins.
+
+SCREEN 3 - Columns 40 to 59
+Add a three-tile-high pipe.
+Add remaining bricks, coins and enemies.
+Place four ascending stair steps.
+Place a seven-tile-high flagpole near the end.
+
+REQUIRED ELEMENTS
+2 pits, each 2 to 3 tiles wide
+2 pipes of different heights
+3 coin question blocks
+2 mushroom question blocks
+2 brick groups of at least 3 bricks
+10 free coins
+4 Goombas
+2 Koopas
+4 ascending stair steps
+1 flagpole with base block
+
+CAMERA
+Starts at x = 0.
+Follows Mario after screen x = 160.
+Never scrolls left.
+Maximum camera x = 640.
+
+LEVEL RESET
+Restore the original map after losing a life.
+Reset camera and Mario to starting positions.
