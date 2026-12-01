@@ -86,3 +86,76 @@ level_map_end:
 ; Working map changes when coins and blocks are used.
 level_map_working:
     times 720 db 0
+
+; GetTile
+; Reads a tile using pixel coordinates.
+; Inputs: x and y through the stack.
+; Output: AL = tile code.
+; Changes: AX only.
+
+GetTile:
+    push bp
+    mov bp, sp
+
+    push bx
+    push dx
+
+    mov ax, [bp+4]
+    cmp ax, 960
+    jae .outside
+
+    mov ax, [bp+6]
+    cmp ax, 192
+    jae .outside
+
+    shr ax, 4
+    mov bx, 60
+    mul bx
+
+    mov bx, [bp+4]
+    shr bx, 4
+    add bx, ax
+
+    xor ax, ax
+    mov al, [level_map_working+bx]
+    jmp .done
+
+.outside:
+    xor ax, ax
+
+.done:
+    pop dx
+    pop bx
+    pop bp
+    ret 4
+
+
+; ResetMap
+; Restores all tiles from the original map.
+; Inputs: none.
+; Output: working map is restored.
+; Changes: none.
+
+ResetMap:
+    push ax
+    push cx
+    push si
+    push di
+    push es
+
+    push ds
+    pop es
+
+    mov si, level_map_original
+    mov di, level_map_working
+    mov cx, 720
+
+    cld
+    rep movsb
+
+    pop es
+    pop di
+    pop si
+    pop cx
+    pop ax
+    ret
