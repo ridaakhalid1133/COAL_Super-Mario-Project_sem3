@@ -49,7 +49,7 @@ level_map_original:
 
     ; Row 7 - Coins, pipe and stairs
     db 0,0,0,11,11,0,0,0,0,0
-    times 30 db 0
+    times 35 db 0
     db 0,0,0,6,7,0,0,0,0,0
     db 0,0,0,10,10,0,12,0,0,0
 
